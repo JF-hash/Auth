@@ -2,6 +2,7 @@ import express from "express";
 import session from "express-session";
 import { authRoutes } from "./routes/authRoutes";
 import { tarefaRoutes } from "./routes/tarefaRoutes";
+import adminRoutes from "./routes/adminRoutes";
 
 const app = express();
 app.use(express.json());
@@ -27,3 +28,5 @@ app.use(authRoutes);
 app.use(tarefaRoutes);
 
 app.listen(3000, () => console.log("✅ App Tarefas rodando em http://localhost:3000"));
+
+app.use(adminRoutes);

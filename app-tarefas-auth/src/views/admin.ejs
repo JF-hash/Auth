@@ -1,0 +1,21 @@
+<h1>Painel Administrativo</h1>
+
+<h2>Usuários cadastrados</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Role</th>
+    </tr>
+
+    <% usuarios.forEach(usuario => { %>
+        <tr>
+            <td><%= usuario.id %></td>
+            <td><%= usuario.nome %></td>
+            <td><%= usuario.email %></td>
+            <td><%= usuario.role %></td>
+        </tr>
+    <% }) %>
+</table>
